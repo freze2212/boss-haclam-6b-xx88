@@ -5,9 +5,14 @@ import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 
-import { Menu, Phone, X } from "lucide-react"
+import { Menu, X } from "lucide-react"
 
 import { APP_LOGO_PATH } from "@/constants"
+
+const TELEGRAM_CONTACT_URL = "https://t.me/HacLamXX88KJC"
+
+const teleContactBtnClass =
+	"px-4 py-2 bg-[#38B7FF] hover:bg-[#2a9ee0] text-white font-semibold rounded-3xl shadow-lg ring-2 ring-[#38B7FF]/50 transform hover:scale-105 transition duration-300 ease-in-out text-sm"
 import { useDomainConfig } from "@/contexts/DomainConfigContext"
 import { menuData } from "@/data/menu-data"
 
@@ -74,14 +79,24 @@ export default function Header() {
 							)
 						})}
 
-					<Link
-						href="tel:0989888888"
-						className="px-3 py-2 bg-gradient-to-r from-orange-500 via-orange-500 to-yellow-500 text-white font-semibold rounded-3xl shadow-lg transform hover:scale-105 transition duration-300 ease-in-out text-sm"
+					<a
+						href={TELEGRAM_CONTACT_URL}
+						target="_blank"
+						rel="noopener noreferrer"
+						className={teleContactBtnClass}
 					>
 						<span className="inline-flex items-center gap-2">
-							<Phone size={16} /> 098 988 8888
+							<Image
+								src="/socials/telegram.svg"
+								width={20}
+								height={20}
+								alt=""
+								aria-hidden
+								unoptimized
+							/>
+							Liên hệ tele
 						</span>
-					</Link>
+					</a>
 				</nav>
 
 				<div className="hidden md:block">
@@ -150,14 +165,25 @@ export default function Header() {
 								)
 							})}
 
-						{/* <Link
-							href="tel:0704096666"
-							className="px-3 py-2 bg-gradient-to-r from-orange-500 via-orange-500 to-yellow-500 text-white font-semibold rounded-3xl shadow-lg transform hover:scale-105 transition duration-300 ease-in-out text-sm"
+						<a
+							href={TELEGRAM_CONTACT_URL}
+							target="_blank"
+							rel="noopener noreferrer"
+							className={teleContactBtnClass}
+							onClick={() => setIsMenuOpen(false)}
 						>
 							<span className="inline-flex items-center gap-2">
-								<Phone size={16} /> 070 409 6666
+								<Image
+									src="/socials/telegram.svg"
+									width={20}
+									height={20}
+									alt=""
+									aria-hidden
+									unoptimized
+								/>
+								Liên hệ tele
 							</span>
-						</Link> */}
+						</a>
 					</nav>
 				</div>
 			)}
