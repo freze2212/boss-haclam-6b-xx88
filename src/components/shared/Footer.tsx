@@ -53,12 +53,6 @@ export default function Footer() {
 								>
 									Trang chủ
 								</Link>
-								<Link
-									href="/su-kien-megalive"
-									className="text-white transition-colors duration-300 hover:cursor-pointer hover:text-amber-500 hover:underline"
-								>
-									Sự kiện Megalive
-								</Link>
 								<p className="text-white transition-colors duration-300   hover:underline hover:cursor-pointer hover:text-amber-500">
 									Liên hệ
 								</p>

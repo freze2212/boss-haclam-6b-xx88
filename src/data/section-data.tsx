@@ -7,10 +7,6 @@ export const sectionData = [
 				title: "2 TRIỆU $",
 				description: "Khách đã kiếm được"
 			}
-		},
-		section_megalive: {
-			title: "Sự kiện Megalive",
-			description: "Livestream & cộng đồng"
 		}
 	}
 ]

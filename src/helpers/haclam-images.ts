@@ -25,14 +25,6 @@ export const SECTION_ABOUT_IMAGES = [
 	HACLAM_IMAGES[4]
 ] as const
 
-/** Trang Megalive — gallery */
-export const SECTION_MEGALIVE_IMAGES = [
-	HACLAM_IMAGES[5],
-	HACLAM_IMAGES[6],
-	HACLAM_IMAGES[7],
-	HACLAM_IMAGES[8]
-] as const
-
 /** Blog / Tin tức — 3 ảnh thẻ */
 export const SECTION_BLOG_IMAGES = [
 	HACLAM_IMAGES[9],

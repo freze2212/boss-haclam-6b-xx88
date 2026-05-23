@@ -6,11 +6,6 @@ export const menuData = [
 		title: "Trang chủ",
 		link: "/"
 	},
-	{
-		id: 2,
-		title: "Sự kiện Megalive",
-		link: "/su-kien-megalive"
-	},
 	// {
 	// 	id: 3,
 	// 	title: "Dịch vụ",

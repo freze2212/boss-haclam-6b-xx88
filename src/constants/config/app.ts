@@ -19,7 +19,6 @@ export const APP_CONFIG = {
 		"Chiến lược vốn",
 		"Câu chuyện thành công",
 		"Truyền cảm hứng",
-		"Megalive",
 		"XX88"
 	] as string[],
 	CREATOR: "KHANHVY",

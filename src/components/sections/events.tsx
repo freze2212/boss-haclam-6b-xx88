@@ -1,7 +1,6 @@
 "use client"
 
 import Image from "next/image"
-import Link from "next/link"
 
 import { SECTION_EVENT_IMAGES } from "@/helpers/haclam-images"
 
@@ -91,15 +90,6 @@ export const SectionEvents = () => {
 									</p>
 								</div>
 							</div>
-						</div>
-
-						<div className="mt-12 text-center">
-							<Link
-								href="/su-kien-megalive"
-								className="px-8 py-4 bg-gradient-to-r from-orange-500 via-orange-500 to-yellow-500 text-white font-semibold rounded-4xl shadow-lg transform hover:scale-105 transition duration-300 ease-in-out text-lg"
-							>
-								Xem thêm
-							</Link>
 						</div>
 					</div>
 				</div>
