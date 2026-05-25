@@ -36,9 +36,4 @@ export const menuData = [
 	// 	title: "Sự kiện",
 	// 	link: "#su-kien"
 	// },
-	{
-		id: 9,
-		title: "Telegram",
-		link: "https://t.me/haclamhoiXX88"
-	}
 ]

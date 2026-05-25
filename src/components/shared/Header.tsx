@@ -8,13 +8,12 @@ import { usePathname } from "next/navigation"
 import { Menu, X } from "lucide-react"
 
 import { APP_LOGO_PATH } from "@/constants"
+import { menuData } from "@/data/menu-data"
 
 const TELEGRAM_CONTACT_URL = "https://t.me/HacLamXX88KJC"
 
 const teleContactBtnClass =
 	"px-4 py-2 bg-[#38B7FF] hover:bg-[#2a9ee0] text-white font-semibold rounded-3xl shadow-lg ring-2 ring-[#38B7FF]/50 transform hover:scale-105 transition duration-300 ease-in-out text-sm"
-import { useDomainConfig } from "@/contexts/DomainConfigContext"
-import { menuData } from "@/data/menu-data"
 
 function isExternalHref(href: string) {
 	return /^https?:\/\//i.test(href)
@@ -23,7 +22,6 @@ function isExternalHref(href: string) {
 export default function Header() {
 	const [isMenuOpen, setIsMenuOpen] = useState(false)
 	const pathname = usePathname()
-	const { tele } = useDomainConfig()
 
 	const toggleMenu = () => {
 		setIsMenuOpen(!isMenuOpen)
@@ -52,8 +50,7 @@ export default function Header() {
 				<nav className="hidden space-x-6 md:flex items-center justify-center">
 					{menuData &&
 						menuData.map((item) => {
-							const href =
-								item.title === "Telegram" ? tele : item.link
+							const href = item.link
 							if (isExternalHref(href)) {
 								return (
 									<a
@@ -136,8 +133,7 @@ export default function Header() {
 					<nav className="relative inset-0 left-0 top-16 min-w-full min-h-full flex-col backdrop-blur-md p-4 md:hidden flex items-center justify-between gap-2">
 						{menuData &&
 							menuData.map((item) => {
-								const href =
-									item.title === "Telegram" ? tele : item.link
+								const href = item.link
 								if (isExternalHref(href)) {
 									return (
 										<a
